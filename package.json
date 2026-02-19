@@ -1,0 +1,21 @@
+{
+  "name": "geo-cli",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "geo": "./src/index.js"
+  },
+  "scripts": {
+    "geo": "node ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1"
+  }
+}
